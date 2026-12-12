@@ -7,6 +7,7 @@ export default function About(){
         "If project have child folders - SDS give options to choose any, to run.",
         "Auto re-direct↗  the user to the localhost URL in a new browser tab.",
         "Shows Info, Warning, and Error - messages to keep you updated.",
+        "Auto Closes the Terminal after successful re-direction."
     ];
 
   return (
